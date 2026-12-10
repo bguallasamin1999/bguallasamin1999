@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140">
+  <defs>
+    <linearGradient id="w1" x1="0" x2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#c026d3"/></linearGradient>
+    <linearGradient id="w2" x1="0" x2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+  </defs>
+  <path fill="url(#w2)" opacity=".5">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite" values="
+      M0 70 C300 20 500 120 800 60 S1100 40 1200 80 V140 H0Z;
+      M0 80 C250 120 550 30 820 90 S1100 110 1200 60 V140 H0Z;
+      M0 70 C300 20 500 120 800 60 S1100 40 1200 80 V140 H0Z"/>
+  </path>
+  <path fill="url(#w1)" opacity=".85">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
+      M0 100 C200 70 450 130 700 95 S1050 80 1200 105 V140 H0Z;
+      M0 95 C250 125 500 75 760 110 S1050 120 1200 90 V140 H0Z;
+      M0 100 C200 70 450 130 700 95 S1050 80 1200 105 V140 H0Z"/>
+  </path>
+  <text x="600" y="128" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" letter-spacing="4" fill="#fff">GRACIAS POR PASAR ✦</text>
+</svg>
